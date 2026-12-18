@@ -1,0 +1,14 @@
+# Full dataset: download from Zenodo with code/python/download.py; only the two samples are in the repository
+data/*/
+!data/single_source_004/
+!data/two_source_002/
+data/*.zip
+data/*.part
+
+# Python / MATLAB / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.asv
+.DS_Store
+Thumbs.db

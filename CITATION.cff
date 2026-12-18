@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper and the dataset."
+type: dataset
+title: "RFSoC L-Band DOA Chamber Dataset"
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/Attapon-Bunwong/rfsoc-lband-doa-dataset"
+keywords:
+  - direction of arrival
+  - antenna array
+  - array calibration
+  - RFSoC
+  - L-band
+  - MVDR
+  - MUSIC
+  - I/Q data
+authors:
+  - family-names: Potakum
+    given-names: Wijitra
+    affiliation: "National Astronomical Research Institute of Thailand (NARIT); Chiang Mai University"
+  - family-names: Bunwong
+    given-names: Attapon
+    affiliation: "National Astronomical Research Institute of Thailand (NARIT); Chiang Mai University"
+  - family-names: Apavatjrut
+    given-names: Anya
+    affiliation: "Chiang Mai University"
+preferred-citation:
+  type: article
+  title: "RFSoC-Based L-Band DOA Estimation With a 4x4 Array: Design, Pilot Calibration, and Chamber Validation"
+  authors:
+    - family-names: Potakum
+      given-names: Wijitra
+    - family-names: Bunwong
+      given-names: Attapon
+    - family-names: Apavatjrut
+      given-names: Anya

@@ -1,0 +1,1720 @@
+{
+  "single_source_001": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 1.31, "MVDR": 1.224, "MUSIC": 1.31}
+    }
+  },
+  "single_source_002": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 1.513, "MVDR": 0.558, "MUSIC": 1.513}
+    }
+  },
+  "single_source_003": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 3.005, "MVDR": 2.174, "MUSIC": 3.005}
+    }
+  },
+  "single_source_004": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 1.329, "MVDR": 1.324, "MUSIC": 1.329}
+    }
+  },
+  "single_source_005": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 0.714, "MVDR": 0.609, "MUSIC": 0.714}
+    }
+  },
+  "single_source_006": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 0.781, "MVDR": 0.303, "MUSIC": 0.781}
+    }
+  },
+  "single_source_007": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 1.233, "MVDR": 0.589, "MUSIC": 1.233}
+    }
+  },
+  "single_source_008": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 1.97, "MVDR": 1.588, "MUSIC": 1.97}
+    }
+  },
+  "single_source_009": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 2.792, "MVDR": 2.477, "MUSIC": 2.792}
+    }
+  },
+  "single_source_010": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 1.189, "MVDR": 1.146, "MUSIC": 1.189}
+    }
+  },
+  "single_source_011": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 2.625, "MVDR": 2.521, "MUSIC": 2.625}
+    }
+  },
+  "single_source_012": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 0.924, "MVDR": 1.076, "MUSIC": 0.924}
+    }
+  },
+  "single_source_013": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 2.14, "MVDR": 1.313, "MUSIC": 2.14}
+    }
+  },
+  "single_source_014": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 3.51, "MVDR": 2.561, "MUSIC": 3.51}
+    }
+  },
+  "single_source_015": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 1.81, "MVDR": 1.912, "MUSIC": 1.81}
+    }
+  },
+  "single_source_016": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 1.146, "MVDR": 1.36, "MUSIC": 1.146}
+    }
+  },
+  "single_source_017": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {"role": "pilot only"}
+  },
+  "single_source_018": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 1.744, "MVDR": 1.406, "MUSIC": 1.744}
+    }
+  },
+  "single_source_019": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 2.408, "MVDR": 1.972, "MUSIC": 2.408}
+    }
+  },
+  "single_source_020": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 3.133, "MVDR": 3.102, "MUSIC": 3.133}
+    }
+  },
+  "single_source_021": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 1.469, "MVDR": 2.14, "MUSIC": 1.469}
+    }
+  },
+  "single_source_022": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -10}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 0.477, "MVDR": 1.061, "MUSIC": 0.477}
+    }
+  },
+  "single_source_023": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 1.777, "MVDR": 1.715, "MUSIC": 1.777}
+    }
+  },
+  "single_source_024": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 2.424, "MVDR": 1.464, "MUSIC": 2.424}
+    }
+  },
+  "single_source_025": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 3.589, "MVDR": 2.877, "MUSIC": 3.589}
+    }
+  },
+  "single_source_026": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 1.953, "MVDR": 2.124, "MUSIC": 1.953}
+    }
+  },
+  "single_source_027": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 2,
+      "error_deg": {"BF": 1.022, "MVDR": 1.451, "MUSIC": 1.022}
+    }
+  },
+  "single_source_028": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 0.407, "MVDR": 1.196, "MUSIC": 0.407}
+    }
+  },
+  "single_source_029": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 5,
+      "error_deg": {"BF": 0.518, "MVDR": 0.556, "MUSIC": 0.518}
+    }
+  },
+  "single_source_030": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 2.011, "MVDR": 1.11, "MUSIC": 2.011}
+    }
+  },
+  "single_source_031": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 4,
+      "error_deg": {"BF": 2.638, "MVDR": 2.501, "MUSIC": 2.638}
+    }
+  },
+  "single_source_032": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 3,
+      "error_deg": {"BF": 1.749, "MVDR": 1.98, "MUSIC": 1.749}
+    }
+  },
+  "single_source_033": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -7.76}
+    ],
+    "ground_truth": "validated",
+    "paper": {
+      "role": "pilot and test",
+      "fold": 1,
+      "error_deg": {"BF": 1.945, "MVDR": 1.812, "MUSIC": 1.945}
+    }
+  },
+  "single_source_034": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_035": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_036": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_037": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_038": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_039": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_040": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_041": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_042": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_043": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_044": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": -4, "tx_height_cm": 110, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_045": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_046": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_047": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_048": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_049": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_050": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_051": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_052": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_053": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_054": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_055": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -30}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_056": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -60, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_057": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -35, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_058": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -20, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_059": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -10, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_060": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": -4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": -4, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_061": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 0,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 0, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_062": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 4,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 4, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_063": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 10,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 10, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_064": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 20,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 20, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_065": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 35,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 35, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "single_source_066": {
+    "scenario": "single_source",
+    "signal": "CW tone",
+    "turntable_az_deg": 60,
+    "n_blocks": 30,
+    "sources": [
+      {"az_deg": 60, "el_deg": 4, "tx_height_cm": 250, "lateral_offset_cm": 0, "transmitter": "horn", "tx_power_dbm": -27.76}
+    ],
+    "ground_truth": "validated"
+  },
+  "two_source_001": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [4.959, 24.635],
+        "MVDR": [4.028, 0.376],
+        "MUSIC": [5.069, 9.73]
+      }
+    }
+  },
+  "two_source_002": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [5.017, 1.904],
+        "MVDR": [2.066, 2.409],
+        "MUSIC": [4.995, 4.071]
+      }
+    }
+  },
+  "two_source_003": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [2.972, 4.137],
+        "MVDR": [3.785, 1.452],
+        "MUSIC": [6.552, 1.452]
+      }
+    }
+  },
+  "two_source_004": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [6.653, 9.282],
+        "MVDR": [7.095, 4.978],
+        "MUSIC": [7.248, 7.308]
+      }
+    }
+  },
+  "two_source_005": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [4.484, 36.445],
+        "MVDR": [2.961, 7.994],
+        "MUSIC": [4.547, 9.265]
+      }
+    }
+  },
+  "two_source_006": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [3.383, 1.397],
+        "MVDR": [1.325, 6.771],
+        "MUSIC": [2.203, 4.193]
+      }
+    }
+  },
+  "two_source_007": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [24.255, 6.195],
+        "MVDR": [4.844, 3.19],
+        "MUSIC": [6.251, 3.396]
+      }
+    }
+  },
+  "two_source_008": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [13.31, 17.653],
+        "MVDR": [26.976, 4.753],
+        "MUSIC": [25.12, 5.899]
+      }
+    }
+  },
+  "two_source_009": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [4.493, 3.604],
+        "MVDR": [4.577, 4.121],
+        "MUSIC": [6.611, 3.241]
+      }
+    }
+  },
+  "two_source_010": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [13.535, 11.47],
+        "MVDR": [8.737, 9.663],
+        "MUSIC": [10.629, 8.129]
+      }
+    }
+  },
+  "two_source_011": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [12.378, 12.733],
+        "MVDR": [19.286, 5.945],
+        "MUSIC": [17.531, 7.479]
+      }
+    }
+  },
+  "two_source_012": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [19.253, 5.779],
+        "MVDR": [5.498, 7.647],
+        "MUSIC": [3.595, 5.192]
+      }
+    }
+  },
+  "two_source_013": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [12.335, 7.697],
+        "MVDR": [4.386, 24.385],
+        "MUSIC": [5.059, 2.664]
+      }
+    }
+  },
+  "two_source_014": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [10.348, 9.782],
+        "MVDR": [19.607, 1.648],
+        "MUSIC": [18.444, 1.774]
+      }
+    }
+  },
+  "two_source_015": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [16.277, 3.73],
+        "MVDR": [18.192, 1.809],
+        "MUSIC": [13.537, 6.467]
+      }
+    }
+  },
+  "two_source_016": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [1.531, 13.744],
+        "MVDR": [11.137, 26.137],
+        "MUSIC": [9.884, 24.848]
+      }
+    }
+  },
+  "two_source_017": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [2.753, 12.262],
+        "MVDR": [10.642, 4.473],
+        "MUSIC": [10.791, 4.607]
+      }
+    }
+  },
+  "two_source_018": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 25, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [6.029, 8.99],
+        "MVDR": [1.372, 13.702],
+        "MUSIC": [6.73, 8.275]
+      }
+    }
+  },
+  "two_source_019": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -25, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [2.66, 7.579],
+        "MVDR": [5.906, 15.874],
+        "MUSIC": [3.688, 13.656]
+      }
+    }
+  },
+  "two_source_020": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [5.175, 4.852],
+        "MVDR": [11.154, 1.721],
+        "MUSIC": [11.106, 1.644]
+      }
+    }
+  },
+  "two_source_021": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 25, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 87.4, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [7.538, 2.872],
+        "MVDR": [4.042, 5.959],
+        "MUSIC": [4.74, 5.732]
+      }
+    }
+  },
+  "two_source_022": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -25, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [4.186, 9.068],
+        "MVDR": [12.18, 17.156],
+        "MUSIC": [11.238, 16.234]
+      }
+    }
+  },
+  "two_source_023": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [0.795, 5.531],
+        "MVDR": [4.521, 2.153],
+        "MUSIC": [6.439, 2.206]
+      }
+    }
+  },
+  "two_source_024": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -87.4, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [2.179, 3.614],
+        "MVDR": [3.428, 8.426],
+        "MUSIC": [1.264, 5.302]
+      }
+    }
+  },
+  "two_source_025": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [4.451, 14.339],
+        "MVDR": [17.322, 27.318],
+        "MUSIC": [6.848, 16.837]
+      }
+    }
+  },
+  "two_source_026": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [1.397, 11.377],
+        "MVDR": [3.206, 7.059],
+        "MUSIC": [3.535, 7.059]
+      }
+    }
+  },
+  "two_source_027": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [1.214, 9.114],
+        "MVDR": [4.132, 14.09],
+        "MUSIC": [1.708, 8.453]
+      }
+    }
+  },
+  "two_source_028": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-40 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (0 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_029": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-20 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (20 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_030": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (0 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (40 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_031": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-35 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (-5 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_032": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-15 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (15 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_033": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (5 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (35 deg), and so does the test plan's own lateral offset; not used in the paper"
+  },
+  "two_source_034": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 6, "tx_height_cm": 285, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-40 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (0 deg); not used in the paper"
+  },
+  "two_source_035": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 6, "tx_height_cm": 285, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-20 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (20 deg); not used in the paper"
+  },
+  "two_source_036": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 6, "tx_height_cm": 285, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (0 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (40 deg); not used in the paper"
+  },
+  "two_source_037": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-40 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (0 deg); not used in the paper"
+  },
+  "two_source_038": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (-20 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (20 deg); not used in the paper"
+  },
+  "two_source_039": {
+    "scenario": "two_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "uncertain",
+    "note": "ground truth uncertain: az_deg of the second source follows the test plan (0 deg), but the DOA estimates of this source setting favor the mirror position about the turntable azimuth (40 deg); not used in the paper"
+  },
+  "three_source_001": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [17.377, 1.893, 20.125],
+        "MVDR": [5.23, 18.255, 28.188],
+        "MUSIC": [6.255, 19.714, 33.896]
+      }
+    }
+  },
+  "three_source_002": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [17.9, 2.278, 17.854],
+        "MVDR": [21.471, 4.895, 14.386],
+        "MUSIC": [23.686, 8.667, 10.692]
+      }
+    }
+  },
+  "three_source_003": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": 5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -268, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [20.897, 2.4, 17.163],
+        "MVDR": [4.796, 16.156, 3.917],
+        "MUSIC": [19.993, 1.475, 17.826]
+      }
+    }
+  },
+  "three_source_004": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -5, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [15.989, 3.272, 25.103],
+        "MVDR": [6.701, 5.8, 11.034],
+        "MUSIC": [7.679, 4.843, 28.139]
+      }
+    }
+  },
+  "three_source_005": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 15, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [16.13, 3.606, 23.1],
+        "MVDR": [22.767, 8.504, 14.913],
+        "MUSIC": [4.661, 9.058, 14.334]
+      }
+    }
+  },
+  "three_source_006": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 35, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 268, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [21.394, 3.152, 20.395],
+        "MVDR": [2.348, 16.451, 6.88],
+        "MUSIC": [1.171, 2.449, 4.631]
+      }
+    }
+  },
+  "three_source_007": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [20.565, 3.19, 26.033],
+        "MVDR": [1.288, 5.915, 1.66],
+        "MUSIC": [5.726, 3.961, 3.424]
+      }
+    }
+  },
+  "three_source_008": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -20, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [20.758, 2.662, 24.089],
+        "MVDR": [20.45, 3.434, 4.43],
+        "MUSIC": [4.494, 1.583, 4.588]
+      }
+    }
+  },
+  "three_source_009": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 40, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 369, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": 0, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -363, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [24.784, 1.787, 21.726],
+        "MVDR": [3.789, 17.085, 1.616],
+        "MUSIC": [6.848, 3.22, 1.507]
+      }
+    }
+  },
+  "three_source_010": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": -20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": -20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [11.979, 3.965, 14.031],
+        "MVDR": [5.735, 20.035, 25.723],
+        "MUSIC": [5.255, 4.926, 3.251]
+      }
+    }
+  },
+  "three_source_011": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 0,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 0, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": -10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [12.983, 3.925, 12.731],
+        "MVDR": [19.23, 15.363, 0.827],
+        "MUSIC": [18.016, 14.893, 2.08]
+      }
+    }
+  },
+  "three_source_012": {
+    "scenario": "three_source",
+    "signal": "tones from independent transmitters",
+    "turntable_az_deg": 20,
+    "n_blocks": 100,
+    "sources": [
+      {"az_deg": 30, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": 176, "transmitter": "ADALM-Pluto, Vivaldi element"},
+      {"az_deg": 20, "el_deg": 12, "tx_height_cm": 393, "lateral_offset_cm": 0, "transmitter": "ADALM-Pluto, horn"},
+      {"az_deg": 10, "el_deg": 0, "tx_height_cm": 180, "lateral_offset_cm": -176, "transmitter": "ADALM-Pluto, Vivaldi element"}
+    ],
+    "ground_truth": "nominal",
+    "paper": {
+      "role": "test only",
+      "error_deg": {
+        "BF": [16.494, 4.582, 11.211],
+        "MVDR": [2.384, 6.525, 2.206],
+        "MUSIC": [14.107, 3.384, 4.428]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Keep the data files byte-identical to the Zenodo record (their SHA-256 checksums are in data/SHA256SUMS.txt):
+# no line-ending conversion on checkout.
+data/** -text
+*.h5 binary
+*.jpg binary
+*.png binary

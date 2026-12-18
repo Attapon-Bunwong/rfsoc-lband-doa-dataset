@@ -1,0 +1,49 @@
+{
+  "dataset": "RFSoC L-Band DOA Chamber Dataset",
+  "version": "1.0.0",
+  "carrier_hz": 1420000000.0,
+  "wavelength_m": 0.211121,
+  "sample_rate_hz": 245760000.0,
+  "samples_per_block": 32768,
+  "n_channels": 16,
+  "signal_offset_hz": {"single_source": 20000000.0, "two_source": 16990000.0, "three_source": 16990000.0},
+  "array": {
+    "description": "4 x 4 uniform rectangular array in the y-z plane, looking along +x; horizontal polarization",
+    "element_spacing_m": 0.1,
+    "elements": [
+      {"channel": 1, "y_m": -0.15, "z_m": 0.15},
+      {"channel": 2, "y_m": -0.15, "z_m": 0.05},
+      {"channel": 3, "y_m": -0.15, "z_m": -0.05},
+      {"channel": 4, "y_m": -0.15, "z_m": -0.15},
+      {"channel": 5, "y_m": -0.05, "z_m": 0.15},
+      {"channel": 6, "y_m": -0.05, "z_m": 0.05},
+      {"channel": 7, "y_m": -0.05, "z_m": -0.05},
+      {"channel": 8, "y_m": -0.05, "z_m": -0.15},
+      {"channel": 9, "y_m": 0.05, "z_m": 0.15},
+      {"channel": 10, "y_m": 0.05, "z_m": 0.05},
+      {"channel": 11, "y_m": 0.05, "z_m": -0.05},
+      {"channel": 12, "y_m": 0.05, "z_m": -0.15},
+      {"channel": 13, "y_m": 0.15, "z_m": 0.15},
+      {"channel": 14, "y_m": 0.15, "z_m": 0.05},
+      {"channel": 15, "y_m": 0.15, "z_m": -0.05},
+      {"channel": 16, "y_m": 0.15, "z_m": -0.15}
+    ]
+  },
+  "angles": {
+    "azimuth": "degrees, from +x towards +y",
+    "elevation": "degrees, from the x-y plane towards +z",
+    "steering_vector": "a_k = exp(1j*2*pi/wavelength_m * (y_k*cos(el)*sin(az) + z_k*sin(el)))"
+  },
+  "geometry": {
+    "range_m": 10,
+    "array_height_cm": 180,
+    "azimuth": "az = turntable_az_deg + atan(lateral_offset_cm / (100 * range_m))",
+    "elevation": "el = atan((tx_height_cm - array_height_cm) / (100 * range_m))"
+  },
+  "receiver": {
+    "device": "Xilinx Zynq UltraScale+ RFSoC XCZU49DR (ZCU216 board)",
+    "adc_sample_rate_hz": 2457600000.0,
+    "adc_bits": 14,
+    "decimation": 10
+  }
+}
