@@ -1,5 +1,7 @@
 # RFSoC L-Band DOA Chamber Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25325172.svg)](https://doi.org/10.5281/zenodo.25325172)
+
 Sixteen-channel complex baseband (I/Q) recordings of a 4 × 4 L-band antenna array, digitized by a single RFSoC
 device in a semi-anechoic EMC test chamber, with one, two, or three transmitters at known directions. The dataset is meant for
 developing and comparing array calibration and direction-of-arrival (DOA) estimation methods on real hardware data,
@@ -15,7 +17,7 @@ Chamber Validation* by W. Potakum, A. Bunwong, and A. Apavatjrut (publication de
 | Receiver | Xilinx Zynq UltraScale+ RFSoC (ZCU216 board), direct sampling at 2457.6 MSPS, on-chip down-conversion to complex I/Q at 245.76 MSPS |
 | Captures | 117: 66 single-source, 39 two-source, 12 three-source |
 | Ground truth | azimuth and elevation of every source in every capture |
-| Size | 8.4 GB on Zenodo (DOI to be added); this repository holds the code, the metadata and two short sample captures (10 MB) |
+| Size | 8.4 GB on Zenodo ([10.5281/zenodo.25325172](https://doi.org/10.5281/zenodo.25325172)); this repository holds the code, the metadata and two short sample captures (10 MB) |
 
 ## Hardware
 
@@ -124,7 +126,7 @@ holds the first 4 blocks of its capture (131,072 snapshots, about 5 MB), which i
 is the same as the full data, so code written for the samples runs unchanged on the full dataset.
 
 **Full dataset (Zenodo).** All 117 captures with all their blocks (8.4 GB) are archived openly on
-Zenodo (the DOI link will be added here when the record is published). The record holds three archives, `single_source.zip` (2.2 GB), `two_source.zip`
+Zenodo, https://doi.org/10.5281/zenodo.25325172. The record holds three archives, `single_source.zip` (2.2 GB), `two_source.zip`
 (4.8 GB) and `three_source.zip` (1.5 GB), which unpack into `data/` (one folder per capture, replacing the shortened
 samples); the same `setup.json`, `captures.json` and `calibration.json` as this repository; and `SHA256SUMS.txt`. To
 download, check and unpack all three scenarios, or only one, run in a terminal from the repository folder (see
@@ -405,7 +407,21 @@ fold, 39 multi-source captures averaged over the five folds) to within their pri
 
 If you use the data, please cite both the paper and the dataset:
 
-BibTeX entries will be added when the paper and the Zenodo record are published; until then, see `CITATION.cff`.
+Dataset:
+
+```bibtex
+@dataset{potakum_rfsoc_lband_doa_2026,
+  author    = {Potakum, Wijitra and Bunwong, Attapon and Apavatjrut, Anya},
+  title     = {{RFSoC L-Band DOA Chamber Dataset: 16-Channel I/Q Captures of a 4 x 4 Array With One to Three Sources}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25325172},
+  url       = {https://doi.org/10.5281/zenodo.25325172}
+}
+```
+
+The BibTeX entry of the paper will be added when it is published; until then, see `CITATION.cff`.
 
 ## License
 

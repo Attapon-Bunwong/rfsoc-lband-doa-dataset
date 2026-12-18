@@ -14,7 +14,7 @@ import sys
 import urllib.request
 import zipfile
 
-ZENODO_RECORD = None          # the record number of https://doi.org/10.5281/zenodo.<number>, set at publication
+ZENODO_RECORD = "25325172"    # https://doi.org/10.5281/zenodo.25325172
 SCENARIOS = ("single_source", "two_source", "three_source")
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 CHUNK = 1 << 20
