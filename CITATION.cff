@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite the paper and the dataset."
 type: dataset
 title: "RFSoC L-Band DOA Chamber Dataset: 16-Channel I/Q Captures of a 4 × 4 Array With One to Three Sources"
-version: 1.0.0
-doi: 10.5281/zenodo.25325172
-url: "https://doi.org/10.5281/zenodo.25325172"
+version: 1.1.0
+doi: 10.5281/zenodo.25325171
+url: "https://doi.org/10.5281/zenodo.25325171"
 license: CC-BY-4.0
 repository-code: "https://github.com/Attapon-Bunwong/rfsoc-lband-doa-dataset"
 keywords:

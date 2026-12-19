@@ -1,6 +1,6 @@
 # RFSoC L-Band DOA Chamber Dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25325172.svg)](https://doi.org/10.5281/zenodo.25325172)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25325171.svg)](https://doi.org/10.5281/zenodo.25325171)
 
 Sixteen-channel complex baseband (I/Q) recordings of a 4 × 4 L-band antenna array, digitized by a single RFSoC
 device in a semi-anechoic EMC test chamber, with one, two, or three transmitters at known directions. The dataset is meant for
@@ -17,7 +17,7 @@ Chamber Validation* by W. Potakum, A. Bunwong, and A. Apavatjrut (publication de
 | Receiver | Xilinx Zynq UltraScale+ RFSoC (ZCU216 board), direct sampling at 2457.6 MSPS, on-chip down-conversion to complex I/Q at 245.76 MSPS |
 | Captures | 117: 66 single-source, 39 two-source, 12 three-source |
 | Ground truth | azimuth and elevation of every source in every capture |
-| Size | 8.4 GB on Zenodo ([10.5281/zenodo.25325172](https://doi.org/10.5281/zenodo.25325172)); this repository holds the code, the metadata and two short sample captures (10 MB) |
+| Size | 8.4 GB on Zenodo ([10.5281/zenodo.25325171](https://doi.org/10.5281/zenodo.25325171)); this repository holds the code, the metadata and two short sample captures (10 MB) |
 
 ## Hardware
 
@@ -48,7 +48,7 @@ XM655 card of the ZCU216 (four Mini-Circuits TCM2-33WX+, 10–3000 MHz, and four
 and eight use 180° hybrid couplers (RFHB04G18GPI, 4–18 GHz) with additional cables of unequal length and an external
 DC block (the XM655 card has DC-blocking capacitors behind its baluns). Twelve of the sixteen baluns thus work
 outside their rated band, which gives large gain and phase differences between the channels. The calibration of
-the paper corrects the phase differences. The bandpass filters, amplifiers, antennas and their cables are the same
+the paper corrects these gain and phase differences. The bandpass filters, amplifiers, antennas and their cables are the same
 in every channel.
 
 Which channel has which balun was not recorded, but the data identify it (paper, Section IV-D):
@@ -142,7 +142,7 @@ holds the first 4 blocks of its capture (131,072 snapshots, about 5 MB), which i
 is the same as the full data, so code written for the samples runs unchanged on the full dataset.
 
 **Full dataset (Zenodo).** All 117 captures with all their blocks (8.4 GB) are archived openly on
-Zenodo, https://doi.org/10.5281/zenodo.25325172. The record holds three archives, `single_source.zip` (2.2 GB), `two_source.zip`
+Zenodo, https://doi.org/10.5281/zenodo.25325171. The record holds three archives, `single_source.zip` (2.2 GB), `two_source.zip`
 (4.8 GB) and `three_source.zip` (1.5 GB), which unpack into `data/` (one folder per capture, replacing the shortened
 samples); the same `setup.json`, `captures.json` and `calibration.json` as this repository; and `SHA256SUMS.txt`. To
 download, check and unpack all three scenarios, or only one, run in a terminal from the repository folder (see
@@ -234,8 +234,10 @@ geometry and the receiver. Element positions, in metres, in the frame of the ang
 
 ### `data/calibration.json`
 
-The phase calibration of the paper: 16 complex coefficients c<sub>k</sub> = `re[k]` + j `im[k]` (channel 1 to 16,
-unit magnitude), applied as x<sub>cal,k</sub>(t) = c<sub>k</sub> x<sub>k</sub>(t).
+The gain and phase calibration of the paper: 16 complex coefficients c<sub>k</sub> = `re[k]` + j `im[k]` (channel 1
+to 16), applied as x<sub>cal,k</sub>(t) = c<sub>k</sub> x<sub>k</sub>(t). |c<sub>k</sub>| is the inverse of the gain
+of channel k relative to channel 1, and arg c<sub>k</sub> its phase correction. (Version 1.0.0 of the dataset held
+the phase-only calibration of the first manuscript, with |c<sub>k</sub>| = 1.)
 
 ```json
 {
@@ -252,13 +254,13 @@ unit magnitude), applied as x<sub>cal,k</sub>(t) = c<sub>k</sub> x<sub>k</sub>(t
   in the fold's `test` list (the boresight capture included). The paper evaluates each single-source capture with
   the calibration of its own fold, and each multi-source capture with all five (errors averaged).
 
-![Offline calibration and DOA evaluation pipeline: 16-channel I/Q captures, 30 blocks, cross-validation split into 5 folds, mean phase of each pilot, multi-pilot phase fit, calibration matrix, calibrated sample covariance, BF, MVDR and MUSIC spectra, and peak detection with source matching against the ground truth](images/calibration_pipeline.png)
+![Offline calibration and DOA evaluation pipeline: 16-channel I/Q captures, 30 blocks, cross-validation split into 5 folds, mean gain and phase of each pilot, multi-pilot gain and phase fit, calibration matrix, calibrated sample covariance, BF, MVDR and MUSIC spectra, and peak detection with source matching against the ground truth](images/calibration_pipeline.png)
 
 <p align="center"><em>Offline calibration and DOA evaluation pipeline, repeated for each of the five cross-validation
 folds (dashed frame). Numbers in parentheses are equation numbers of the paper, and the dashed bandpass filter is
 optional and not applied. (Fig. 2 of the paper.)</em></p>
 
-The coefficients follow from the pilot captures by the paper's equations (5)-(10); with the full dataset,
+The coefficients follow from the pilot captures by the paper's equations (5)-(11); with the full dataset,
 `calibration_from_pilots(kind, fold, data_dir)` (`code/python/load.py`) and `calibrate(kind, fold, data_dir)`
 (`code/matlab/calibrate.m`) recompute them, identical to this file to within 10<sup>−12</sup>.
 
@@ -341,50 +343,49 @@ demo('single_source_004')
 demo('two_source_002', 'Plot', true)
 ```
 
-Output on the samples in this repository (4 blocks each):
+Output of the MATLAB demo on the samples in this repository (4 blocks each; the Python demo also prints the
+estimated directions):
 
 ```
-single_source_004 (single_source): 4 of 4 blocks (shortened sample), calibration multi_pilot, fold 5
+single_source_004 (single_source): 4 blocks, calibration multi_pilot
   source 1: true Az  -10.0  El  -4.0
-                     estimate (last fold)   error (deg)
-  BF                      ( -8.85, -3.34)    1.33
-  MVDR                    ( -8.71, -3.69)    1.33
-  MUSIC                   ( -8.85, -3.34)    1.33
-
-two_source_002 (two_source): 4 of 4 blocks (shortened sample), calibration multi_pilot, fold 1/2/3/4/5
+         error (deg), mean over fold(s) 5
+  BF       1.31
+  MVDR     1.32
+  MUSIC    1.31
+two_source_002 (two_source): 4 blocks, calibration multi_pilot
   source 1: true Az  +20.0  El  +0.0
   source 2: true Az  -20.0  El  +0.0
-                     estimate (last fold)   error (deg)
-  BF     (+11.92, -3.67)  (+11.92, -3.67)    9.07 31.91
-  MVDR   (+19.49, -2.00)  (-17.66, -0.64)    2.08  2.36
-  MUSIC  (+17.72, -4.31)  (-15.73, -0.81)    4.99  4.07
+         error (deg), mean over fold(s) [1 2 3 4 5]
+  BF       7.11 34.16
+  MVDR     4.38  3.40
+  MUSIC    4.95  4.19
 ```
 
-With only 4 blocks, the BF spectrum of `two_source_002` has one merged peak (near Az +12°) instead of two, so both
+With only 4 blocks, the BF spectrum of `two_source_002` has one merged peak (near Az +14°) instead of two, so both
 sources are matched to it; MVDR and MUSIC resolve the two sources. With the 30 blocks of the full capture, BF
 resolves them too (below).
 
 ![BF, MVDR and MUSIC spectra of the two_source_002 sample over azimuth and elevation after calibration, with the true directions at Az +20 and -20 degrees as black crosses, the matched estimates as red plus signs, and the -5 dB peak-detection threshold as a dashed contour](images/demo_two_source_002.png)
 
-*`demo.py --plot` on the `two_source_002` sample: BF, MVDR and MUSIC spectra over azimuth and elevation, inside the
+*`demo('two_source_002', 'Plot', true)` (MATLAB) on the `two_source_002` sample: BF, MVDR and MUSIC spectra over azimuth and elevation, inside the
 70° scan cone, in the style of the paper's figures (black × = true source, red + = matched estimate, dashed =
 the −5 dB threshold of the peak search). The distance between × and + on this map is the DOA error as reported.
 Colour ranges, relative to each spectrum's peak: BF −25 to 0 dB (its sidelobes and nulls); MVDR and MUSIC from the
-lowest value of each map to 0 dB, since their background is flat to within 1–2 dB at a level that differs between
-captures (5–11 dB below the peak). `--view uv` (MATLAB: `'View', 'uv'`) plots the
+lowest value of each map to 0 dB, since their background is nearly flat at a level that differs between captures. `--view uv` (MATLAB: `'View', 'uv'`) plots the
 U-V plane (U = cos El sin Az, V = sin El) of the paper's figures instead.*
 
-On a full capture (30 blocks) the demo reproduces the errors of the paper, which it prints alongside; with the full
-data, for example `two_source_002`:
+On a full capture (30 blocks) the demo reproduces the errors of the paper (the `paper` entries of `captures.json`,
+which the Python demo prints alongside); with the full data, for example `two_source_002` (MATLAB):
 
 ```
-two_source_002 (two_source): 30 of 100 blocks, calibration multi_pilot, fold 1/2/3/4/5
+two_source_002 (two_source): 30 blocks, calibration multi_pilot
   source 1: true Az  +20.0  El  +0.0
   source 2: true Az  -20.0  El  +0.0
-                     estimate (last fold)   error (deg)   paper
-  BF     (+17.46, -4.19)  (-18.45, -1.23)    5.02  1.90    5.02  1.90
-  MVDR   (+19.49, -2.00)  (-17.39, -0.63)    2.07  2.41    2.07  2.41
-  MUSIC  (+17.72, -4.31)  (-15.73, -0.81)    4.99  4.07    5.00  4.07
+         error (deg), mean over fold(s) [1 2 3 4 5]
+  BF       4.22  2.01
+  MVDR     4.38  3.40
+  MUSIC    4.93  4.19
 ```
 
 ## Reproducing the paper
@@ -402,8 +403,8 @@ fold, 39 multi-source captures averaged over the five folds) to within their pri
 
 * The chamber is a semi-anechoic chamber for EMC testing, not a fully anechoic antenna measurement chamber. Absorbers
   cover its walls and floor, but residual reflections remain; their level was not measured.
-* The calibrated array still has an angle-dependent phase error of about 14.5° RMS against the ideal steering model,
-  and per-channel gain mismatch (3.7 dB std); see the paper.
+* The calibrated array still has angle-dependent errors of about 14.5° RMS in phase and 2.7 dB RMS in gain against
+  the ideal steering model; see the paper.
 * The ground truth of the multi-source captures is nominal (from the test geometry): their peaks often merge, so
   their DOA estimates cannot confirm it as they do for the single-source captures. Twelve of them have uncertain
   ground truth (next item).
@@ -431,9 +432,9 @@ Dataset:
   title     = {{RFSoC L-Band DOA Chamber Dataset: 16-Channel I/Q Captures of a 4 x 4 Array With One to Three Sources}},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.0.0},
-  doi       = {10.5281/zenodo.25325172},
-  url       = {https://doi.org/10.5281/zenodo.25325172}
+  version   = {1.1.0},
+  doi       = {10.5281/zenodo.25325171},
+  url       = {https://doi.org/10.5281/zenodo.25325171}
 }
 ```
 

@@ -11,7 +11,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 4,
-      "error_deg": {"BF": 1.31, "MVDR": 1.224, "MUSIC": 1.31}
+      "error_deg": {"BF": 1.224, "MVDR": 1.001, "MUSIC": 1.224}
     }
   },
   "single_source_002": {
@@ -26,7 +26,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 1.513, "MVDR": 0.558, "MUSIC": 1.513}
+      "error_deg": {"BF": 0.709, "MVDR": 1.223, "MUSIC": 0.709}
     }
   },
   "single_source_003": {
@@ -41,7 +41,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 3.005, "MVDR": 2.174, "MUSIC": 3.005}
+      "error_deg": {"BF": 2.726, "MVDR": 2.721, "MUSIC": 2.726}
     }
   },
   "single_source_004": {
@@ -56,7 +56,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 1.329, "MVDR": 1.324, "MUSIC": 1.329}
+      "error_deg": {"BF": 1.314, "MVDR": 1.316, "MUSIC": 1.314}
     }
   },
   "single_source_005": {
@@ -71,7 +71,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 0.714, "MVDR": 0.609, "MUSIC": 0.714}
+      "error_deg": {"BF": 0.602, "MVDR": 0.513, "MUSIC": 0.602}
     }
   },
   "single_source_006": {
@@ -86,7 +86,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 0.781, "MVDR": 0.303, "MUSIC": 0.781}
+      "error_deg": {"BF": 0.595, "MVDR": 0.69, "MUSIC": 0.595}
     }
   },
   "single_source_007": {
@@ -101,7 +101,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 1.233, "MVDR": 0.589, "MUSIC": 1.233}
+      "error_deg": {"BF": 0.882, "MVDR": 0.949, "MUSIC": 0.882}
     }
   },
   "single_source_008": {
@@ -116,7 +116,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 1.97, "MVDR": 1.588, "MUSIC": 1.97}
+      "error_deg": {"BF": 1.608, "MVDR": 1.656, "MUSIC": 1.608}
     }
   },
   "single_source_009": {
@@ -131,7 +131,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 2.792, "MVDR": 2.477, "MUSIC": 2.792}
+      "error_deg": {"BF": 2.757, "MVDR": 2.527, "MUSIC": 2.757}
     }
   },
   "single_source_010": {
@@ -146,7 +146,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 1.189, "MVDR": 1.146, "MUSIC": 1.189}
+      "error_deg": {"BF": 1.111, "MVDR": 1.046, "MUSIC": 1.111}
     }
   },
   "single_source_011": {
@@ -161,7 +161,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 4,
-      "error_deg": {"BF": 2.625, "MVDR": 2.521, "MUSIC": 2.625}
+      "error_deg": {"BF": 2.521, "MVDR": 2.521, "MUSIC": 2.521}
     }
   },
   "single_source_012": {
@@ -176,7 +176,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 0.924, "MVDR": 1.076, "MUSIC": 0.924}
+      "error_deg": {"BF": 1.075, "MVDR": 1.075, "MUSIC": 1.075}
     }
   },
   "single_source_013": {
@@ -191,7 +191,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 2.14, "MVDR": 1.313, "MUSIC": 2.14}
+      "error_deg": {"BF": 1.531, "MVDR": 1.74, "MUSIC": 1.531}
     }
   },
   "single_source_014": {
@@ -206,7 +206,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 3.51, "MVDR": 2.561, "MUSIC": 3.51}
+      "error_deg": {"BF": 3.059, "MVDR": 2.987, "MUSIC": 3.059}
     }
   },
   "single_source_015": {
@@ -221,7 +221,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 1.81, "MVDR": 1.912, "MUSIC": 1.81}
+      "error_deg": {"BF": 1.972, "MVDR": 1.72, "MUSIC": 1.972}
     }
   },
   "single_source_016": {
@@ -236,7 +236,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 1.146, "MVDR": 1.36, "MUSIC": 1.146}
+      "error_deg": {"BF": 1.33, "MVDR": 1.135, "MUSIC": 1.33}
     }
   },
   "single_source_017": {
@@ -262,7 +262,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 4,
-      "error_deg": {"BF": 1.744, "MVDR": 1.406, "MUSIC": 1.744}
+      "error_deg": {"BF": 1.555, "MVDR": 1.553, "MUSIC": 1.555}
     }
   },
   "single_source_019": {
@@ -277,7 +277,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 2.408, "MVDR": 1.972, "MUSIC": 2.408}
+      "error_deg": {"BF": 2.231, "MVDR": 2.343, "MUSIC": 2.231}
     }
   },
   "single_source_020": {
@@ -292,7 +292,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 3.133, "MVDR": 3.102, "MUSIC": 3.133}
+      "error_deg": {"BF": 3.072, "MVDR": 3.165, "MUSIC": 3.072}
     }
   },
   "single_source_021": {
@@ -307,7 +307,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 4,
-      "error_deg": {"BF": 1.469, "MVDR": 2.14, "MUSIC": 1.469}
+      "error_deg": {"BF": 1.747, "MVDR": 1.866, "MUSIC": 1.747}
     }
   },
   "single_source_022": {
@@ -322,7 +322,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 0.477, "MVDR": 1.061, "MUSIC": 0.477}
+      "error_deg": {"BF": 0.749, "MVDR": 0.614, "MUSIC": 0.749}
     }
   },
   "single_source_023": {
@@ -337,7 +337,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 1.777, "MVDR": 1.715, "MUSIC": 1.777}
+      "error_deg": {"BF": 1.715, "MVDR": 1.777, "MUSIC": 1.715}
     }
   },
   "single_source_024": {
@@ -352,7 +352,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 2.424, "MVDR": 1.464, "MUSIC": 2.424}
+      "error_deg": {"BF": 1.661, "MVDR": 2.001, "MUSIC": 1.661}
     }
   },
   "single_source_025": {
@@ -367,7 +367,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 3.589, "MVDR": 2.877, "MUSIC": 3.589}
+      "error_deg": {"BF": 3.296, "MVDR": 3.372, "MUSIC": 3.296}
     }
   },
   "single_source_026": {
@@ -382,7 +382,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 1.953, "MVDR": 2.124, "MUSIC": 1.953}
+      "error_deg": {"BF": 2.065, "MVDR": 2.026, "MUSIC": 2.065}
     }
   },
   "single_source_027": {
@@ -397,7 +397,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 2,
-      "error_deg": {"BF": 1.022, "MVDR": 1.451, "MUSIC": 1.022}
+      "error_deg": {"BF": 1.217, "MVDR": 1.231, "MUSIC": 1.217}
     }
   },
   "single_source_028": {
@@ -412,7 +412,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 0.407, "MVDR": 1.196, "MUSIC": 0.407}
+      "error_deg": {"BF": 0.805, "MVDR": 0.604, "MUSIC": 0.805}
     }
   },
   "single_source_029": {
@@ -427,7 +427,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 5,
-      "error_deg": {"BF": 0.518, "MVDR": 0.556, "MUSIC": 0.518}
+      "error_deg": {"BF": 0.251, "MVDR": 0.38, "MUSIC": 0.251}
     }
   },
   "single_source_030": {
@@ -442,7 +442,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 4,
-      "error_deg": {"BF": 2.011, "MVDR": 1.11, "MUSIC": 2.011}
+      "error_deg": {"BF": 1.708, "MVDR": 1.66, "MUSIC": 1.708}
     }
   },
   "single_source_031": {
@@ -472,7 +472,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 3,
-      "error_deg": {"BF": 1.749, "MVDR": 1.98, "MUSIC": 1.749}
+      "error_deg": {"BF": 2.038, "MVDR": 1.583, "MUSIC": 2.038}
     }
   },
   "single_source_033": {
@@ -487,7 +487,7 @@
     "paper": {
       "role": "pilot and test",
       "fold": 1,
-      "error_deg": {"BF": 1.945, "MVDR": 1.812, "MUSIC": 1.945}
+      "error_deg": {"BF": 1.812, "MVDR": 1.945, "MUSIC": 1.812}
     }
   },
   "single_source_034": {
@@ -833,9 +833,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [4.959, 24.635],
-        "MVDR": [4.028, 0.376],
-        "MUSIC": [5.069, 9.73]
+        "BF": [4.685, 16.393],
+        "MVDR": [3.479, 32.725],
+        "MUSIC": [4.849, 24.927]
       }
     }
   },
@@ -852,9 +852,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [5.017, 1.904],
-        "MVDR": [2.066, 2.409],
-        "MUSIC": [4.995, 4.071]
+        "BF": [4.224, 2.007],
+        "MVDR": [4.382, 3.4],
+        "MUSIC": [4.926, 4.191]
       }
     }
   },
@@ -871,9 +871,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [2.972, 4.137],
-        "MVDR": [3.785, 1.452],
-        "MUSIC": [6.552, 1.452]
+        "BF": [2.955, 2.877],
+        "MVDR": [4.074, 0.795],
+        "MUSIC": [5.137, 1.123]
       }
     }
   },
@@ -890,9 +890,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [6.653, 9.282],
-        "MVDR": [7.095, 4.978],
-        "MUSIC": [7.248, 7.308]
+        "BF": [6.988, 6.906],
+        "MVDR": [5.932, 6.126],
+        "MUSIC": [6.862, 7.648]
       }
     }
   },
@@ -909,9 +909,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [4.484, 36.445],
-        "MVDR": [2.961, 7.994],
-        "MUSIC": [4.547, 9.265]
+        "BF": [4.318, 36.647],
+        "MVDR": [3.684, 8.075],
+        "MUSIC": [4.318, 9.513]
       }
     }
   },
@@ -928,9 +928,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [3.383, 1.397],
-        "MVDR": [1.325, 6.771],
-        "MUSIC": [2.203, 4.193]
+        "BF": [3.266, 1.616],
+        "MVDR": [1.026, 6.167],
+        "MUSIC": [2.035, 4.796]
       }
     }
   },
@@ -947,9 +947,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [24.255, 6.195],
-        "MVDR": [4.844, 3.19],
-        "MUSIC": [6.251, 3.396]
+        "BF": [25.848, 4.872],
+        "MVDR": [4.479, 4.015],
+        "MUSIC": [5.386, 4.6]
       }
     }
   },
@@ -966,9 +966,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [13.31, 17.653],
-        "MVDR": [26.976, 4.753],
-        "MUSIC": [25.12, 5.899]
+        "BF": [18.394, 12.391],
+        "MVDR": [5.459, 5.205],
+        "MUSIC": [18.337, 7.158]
       }
     }
   },
@@ -985,9 +985,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [4.493, 3.604],
-        "MVDR": [4.577, 4.121],
-        "MUSIC": [6.611, 3.241]
+        "BF": [4.558, 3.166],
+        "MVDR": [4.816, 3.441],
+        "MUSIC": [6.349, 2.654]
       }
     }
   },
@@ -1004,9 +1004,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [13.535, 11.47],
-        "MVDR": [8.737, 9.663],
-        "MUSIC": [10.629, 8.129]
+        "BF": [13.699, 11.302],
+        "MVDR": [5.829, 10.025],
+        "MUSIC": [11.555, 9.403]
       }
     }
   },
@@ -1023,9 +1023,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [12.378, 12.733],
-        "MVDR": [19.286, 5.945],
-        "MUSIC": [17.531, 7.479]
+        "BF": [12.829, 12.232],
+        "MVDR": [9.199, 8.169],
+        "MUSIC": [16.438, 8.562]
       }
     }
   },
@@ -1042,9 +1042,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [19.253, 5.779],
-        "MVDR": [5.498, 7.647],
-        "MUSIC": [3.595, 5.192]
+        "BF": [18.711, 6.328],
+        "MVDR": [4.048, 4.742],
+        "MUSIC": [19.889, 5.199]
       }
     }
   },
@@ -1061,9 +1061,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [12.335, 7.697],
-        "MVDR": [4.386, 24.385],
-        "MUSIC": [5.059, 2.664]
+        "BF": [11.784, 8.231],
+        "MVDR": [11.909, 8.184],
+        "MUSIC": [13.106, 6.956]
       }
     }
   },
@@ -1080,9 +1080,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [10.348, 9.782],
-        "MVDR": [19.607, 1.648],
-        "MUSIC": [18.444, 1.774]
+        "BF": [11.12, 8.942],
+        "MVDR": [13.091, 6.913],
+        "MUSIC": [14.081, 5.92]
       }
     }
   },
@@ -1099,9 +1099,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [16.277, 3.73],
-        "MVDR": [18.192, 1.809],
-        "MUSIC": [13.537, 6.467]
+        "BF": [14.85, 5.152],
+        "MVDR": [19.872, 0.721],
+        "MUSIC": [17.834, 2.262]
       }
     }
   },
@@ -1118,9 +1118,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [1.531, 13.744],
-        "MVDR": [11.137, 26.137],
-        "MUSIC": [9.884, 24.848]
+        "BF": [1.469, 13.731],
+        "MVDR": [1.914, 13.303],
+        "MUSIC": [2.291, 12.86]
       }
     }
   },
@@ -1137,9 +1137,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [2.753, 12.262],
-        "MVDR": [10.642, 4.473],
-        "MUSIC": [10.791, 4.607]
+        "BF": [2.892, 12.109],
+        "MVDR": [4.82, 10.183],
+        "MUSIC": [5.454, 9.57]
       }
     }
   },
@@ -1156,9 +1156,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [6.029, 8.99],
-        "MVDR": [1.372, 13.702],
-        "MUSIC": [6.73, 8.275]
+        "BF": [5.694, 9.317],
+        "MVDR": [8.921, 6.084],
+        "MUSIC": [9.071, 5.999]
       }
     }
   },
@@ -1175,9 +1175,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [2.66, 7.579],
-        "MVDR": [5.906, 15.874],
-        "MUSIC": [3.688, 13.656]
+        "BF": [2.734, 7.453],
+        "MVDR": [3.363, 6.699],
+        "MUSIC": [2.474, 7.806]
       }
     }
   },
@@ -1194,9 +1194,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [5.175, 4.852],
-        "MVDR": [11.154, 1.721],
-        "MUSIC": [11.106, 1.644]
+        "BF": [4.918, 5.124],
+        "MVDR": [4.534, 5.635],
+        "MUSIC": [6.458, 3.628]
       }
     }
   },
@@ -1213,9 +1213,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [7.538, 2.872],
-        "MVDR": [4.042, 5.959],
-        "MUSIC": [4.74, 5.732]
+        "BF": [7.297, 3.035],
+        "MVDR": [6.926, 3.158],
+        "MUSIC": [7.094, 3.257]
       }
     }
   },
@@ -1232,9 +1232,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [4.186, 9.068],
-        "MVDR": [12.18, 17.156],
-        "MUSIC": [11.238, 16.234]
+        "BF": [3.997, 8.887],
+        "MVDR": [4.303, 9.303],
+        "MUSIC": [4.774, 9.717]
       }
     }
   },
@@ -1251,9 +1251,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [0.795, 5.531],
-        "MVDR": [4.521, 2.153],
-        "MUSIC": [6.439, 2.206]
+        "BF": [1.288, 6.072],
+        "MVDR": [1.836, 6.71],
+        "MUSIC": [1.233, 4.554]
       }
     }
   },
@@ -1270,9 +1270,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [2.179, 3.614],
-        "MVDR": [3.428, 8.426],
-        "MUSIC": [1.264, 5.302]
+        "BF": [1.993, 3.672],
+        "MVDR": [0.825, 4.27],
+        "MUSIC": [1.727, 3.975]
       }
     }
   },
@@ -1289,9 +1289,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [4.451, 14.339],
-        "MVDR": [17.322, 27.318],
-        "MUSIC": [6.848, 16.837]
+        "BF": [4.368, 14.271],
+        "MVDR": [5.963, 15.955],
+        "MUSIC": [5.702, 15.637]
       }
     }
   },
@@ -1308,9 +1308,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [1.397, 11.377],
-        "MVDR": [3.206, 7.059],
-        "MUSIC": [3.535, 7.059]
+        "BF": [1.726, 11.665],
+        "MVDR": [2.055, 12.051],
+        "MUSIC": [1.781, 11.6]
       }
     }
   },
@@ -1327,9 +1327,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [1.214, 9.114],
-        "MVDR": [4.132, 14.09],
-        "MUSIC": [1.708, 8.453]
+        "BF": [0.945, 9.27],
+        "MVDR": [0.629, 9.651],
+        "MUSIC": [2.534, 7.83]
       }
     }
   },
@@ -1491,9 +1491,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [17.377, 1.893, 20.125],
-        "MVDR": [5.23, 18.255, 28.188],
-        "MUSIC": [6.255, 19.714, 33.896]
+        "BF": [17.589, 1.788, 20.324],
+        "MVDR": [16.283, 3.393, 21.549],
+        "MUSIC": [17.02, 3.514, 22.315]
       }
     }
   },
@@ -1511,9 +1511,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [17.9, 2.278, 17.854],
-        "MVDR": [21.471, 4.895, 14.386],
-        "MUSIC": [23.686, 8.667, 10.692]
+        "BF": [17.848, 2.171, 18.026],
+        "MVDR": [22.157, 6.491, 12.774],
+        "MUSIC": [20.453, 3.565, 15.65]
       }
     }
   },
@@ -1531,9 +1531,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [20.897, 2.4, 17.163],
-        "MVDR": [4.796, 16.156, 3.917],
-        "MUSIC": [19.993, 1.475, 17.826]
+        "BF": [20.233, 2.064, 17.22],
+        "MVDR": [20.914, 3.722, 15.56],
+        "MUSIC": [21.759, 3.896, 15.732]
       }
     }
   },
@@ -1551,9 +1551,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [15.989, 3.272, 25.103],
-        "MVDR": [6.701, 5.8, 11.034],
-        "MUSIC": [7.679, 4.843, 28.139]
+        "BF": [16.467, 2.846, 25.052],
+        "MVDR": [4.689, 2.774, 26.088],
+        "MUSIC": [6.743, 2.413, 25.528]
       }
     }
   },
@@ -1571,9 +1571,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [16.13, 3.606, 23.1],
-        "MVDR": [22.767, 8.504, 14.913],
-        "MUSIC": [4.661, 9.058, 14.334]
+        "BF": [16.969, 2.775, 22.851],
+        "MVDR": [2.436, 5.27, 18.056],
+        "MUSIC": [4.564, 4.233, 19.156]
       }
     }
   },
@@ -1591,9 +1591,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [21.394, 3.152, 20.395],
-        "MVDR": [2.348, 16.451, 6.88],
-        "MUSIC": [1.171, 2.449, 4.631]
+        "BF": [20.623, 2.842, 20.5],
+        "MVDR": [1.634, 6.299, 17.067],
+        "MUSIC": [14.049, 4.019, 19.564]
       }
     }
   },
@@ -1611,9 +1611,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [20.565, 3.19, 26.033],
-        "MVDR": [1.288, 5.915, 1.66],
-        "MUSIC": [5.726, 3.961, 3.424]
+        "BF": [20.841, 2.859, 25.743],
+        "MVDR": [2.658, 2.683, 4.625],
+        "MUSIC": [4.575, 2.807, 4.169]
       }
     }
   },
@@ -1631,9 +1631,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [20.758, 2.662, 24.089],
-        "MVDR": [20.45, 3.434, 4.43],
-        "MUSIC": [4.494, 1.583, 4.588]
+        "BF": [21.173, 2.153, 24.405],
+        "MVDR": [3.419, 0.777, 5.969],
+        "MUSIC": [4.704, 0.717, 16.311]
       }
     }
   },
@@ -1651,9 +1651,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [24.784, 1.787, 21.726],
-        "MVDR": [3.789, 17.085, 1.616],
-        "MUSIC": [6.848, 3.22, 1.507]
+        "BF": [24.407, 1.688, 21.666],
+        "MVDR": [7.14, 1.435, 2.932],
+        "MUSIC": [18.185, 2.85, 1.014]
       }
     }
   },
@@ -1671,9 +1671,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [11.979, 3.965, 14.031],
-        "MVDR": [5.735, 20.035, 25.723],
-        "MUSIC": [5.255, 4.926, 3.251]
+        "BF": [12.19, 3.667, 14.241],
+        "MVDR": [8.876, 10.69, 11.945],
+        "MUSIC": [9.822, 8.38, 8.443]
       }
     }
   },
@@ -1691,9 +1691,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [12.983, 3.925, 12.731],
-        "MVDR": [19.23, 15.363, 0.827],
-        "MUSIC": [18.016, 14.893, 2.08]
+        "BF": [12.856, 3.92, 12.859],
+        "MVDR": [11.781, 8.352, 9.607],
+        "MUSIC": [13.151, 10.728, 7.184]
       }
     }
   },
@@ -1711,9 +1711,9 @@
     "paper": {
       "role": "test only",
       "error_deg": {
-        "BF": [16.494, 4.582, 11.211],
-        "MVDR": [2.384, 6.525, 2.206],
-        "MUSIC": [14.107, 3.384, 4.428]
+        "BF": [15.97, 4.586, 11.076],
+        "MVDR": [14.88, 7.289, 4.754],
+        "MUSIC": [16.327, 11.758, 2.893]
       }
     }
   }
