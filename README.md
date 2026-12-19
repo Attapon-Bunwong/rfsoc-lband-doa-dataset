@@ -43,6 +43,22 @@ in the second Nyquist zone at 2457.6 MSPS (14 bit, all tiles synchronized); on-c
 decimation by 10 give complex I/Q samples at 245.76 MSPS, which are buffered and sent to a host PC. No analog mixer
 or local oscillator is used. The dataset contains these I/Q samples exactly as delivered by the RFSoC.
 
+The balun stage was built from the parts at hand and differs between channels. Eight channels use the baluns of the
+XM655 card of the ZCU216 (four Mini-Circuits TCM2-33WX+, 10–3000 MHz, and four Anaren BD1631J50100AHF, 1.6–3.1 GHz),
+and eight use 180° hybrid couplers (RFHB04G18GPI, 4–18 GHz) with additional cables of unequal length and an external
+DC block (the XM655 card has DC-blocking capacitors behind its baluns). Twelve of the sixteen baluns thus work
+outside their rated band, which gives large gain and phase differences between the channels. The calibration of
+the paper corrects the phase differences. The bandpass filters, amplifiers, antennas and their cables are the same
+in every channel.
+
+Which channel has which balun was not recorded, but the data identify it (paper, Section IV-D):
+
+| Channels | Balun | Evidence |
+|---|---|---|
+| 1–4, 9–12 | hybrid coupler | about 7 dB less received power and 5 dB lower receiver noise than the other eight |
+| 5, 6, 13, 14 | BD1631J50100AHF | lag channels 7, 8, 15, 16 by 124°, as the vendor S-parameters predict (126°) |
+| 7, 8, 15, 16 | TCM2-33WX+ | |
+
 The antenna is a 5 × 5 array of dual-polarized Vivaldi elements. Only the horizontal polarization of the inner
 4 × 4 elements is connected (16 ADC channels on one board), so the dataset contains this 4 × 4 array in one
 polarization. The outer ring of elements is not connected. It gives the edge elements of the 4 × 4 array neighbors
