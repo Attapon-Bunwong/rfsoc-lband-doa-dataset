@@ -12,7 +12,7 @@ Chamber Validation* by W. Potakum, A. Bunwong, and A. Apavatjrut (publication de
 
 | | |
 |---|---|
-| Array | inner 4 × 4 of a 5 × 5 dual-polarized Vivaldi array: 16 horizontally polarized elements, 0.1 m spacing (0.474 λ) |
+| Array | inner 4 × 4 of a 6 × 6 dual-polarized Vivaldi array: 16 horizontally polarized elements, 0.1 m spacing (0.474 λ) |
 | Signal | near 1420 MHz (the hydrogen line); a CW tone, or one tone per transmitter in multi-source captures |
 | Receiver | Xilinx Zynq UltraScale+ RFSoC (ZCU216 board), direct sampling at 2457.6 MSPS, on-chip down-conversion to complex I/Q at 245.76 MSPS |
 | Captures | 117: 66 single-source, 39 two-source, 12 three-source |
@@ -24,17 +24,17 @@ Chamber Validation* by W. Potakum, A. Bunwong, and A. Apavatjrut (publication de
 <p align="center">
   <img src="images/receiver.jpg" width="32%" alt="Receiver enclosure with the ZCU216 RFSoC board, the bandpass filters and baluns, and the power supply">
   <img src="images/array_in_chamber.jpg" width="32%" alt="Rear view of the antenna array on its mobile frame in the EMC test chamber">
-  <img src="images/array_front.jpg" width="32%" alt="Front view of the 5 x 5 dual-polarized Vivaldi array above the receiver enclosure">
+  <img src="images/array_front.jpg" width="32%" alt="Front view of the 6 x 6 dual-polarized Vivaldi array">
 </p>
 <p align="center"><em>(a) Receiver enclosure with the ZCU216 RFSoC board (center), the bandpass filters and baluns
 (right), and the power supply (left). (b) Rear view of the antenna array on its mobile frame in the EMC test chamber,
-with pyramidal absorbers on the floor and walls. (c) Front view of the 5 × 5 dual-polarized Vivaldi array, with only
-its inner 4 × 4 elements connected, above the enclosure of (a). (Fig. 3 of the paper.)</em></p>
+with pyramidal absorbers on the floor and walls. (c) Front view of the 6 × 6 dual-polarized Vivaldi array, with only
+its inner 4 × 4 elements connected. (Fig. 1 of the paper.)</em></p>
 
 ![Block diagram: the 4 x 4 antenna array, the RF front end with a bandpass filter, LNA and 180-degree balun per channel, the ZCU216 RFSoC with the RF data converter (ADC, mixer, decimation by 10), the multiplexer, two DDR4 controllers, rate conversion and buffer and the Ethernet controller, and the MATLAB host PC on 1 GbE](images/system_architecture.png)
 
 <p align="center"><em>System block diagram with the 4 × 4 antenna array, the per-channel RF front end, the RFSoC,
-and the MATLAB host. The dots and the stacked row stand for the identical channels 3 to 14. (Fig. 1 of the
+and the MATLAB host. The dots and the stacked row stand for the identical channels 3 to 14. (Fig. 2 of the
 paper.)</em></p>
 
 Each of the 16 channels passes a bandpass filter (VBFZ-1400-S+, 1350–1450 MHz), a low-noise amplifier (Fairview
@@ -59,7 +59,7 @@ Which channel has which balun was not recorded, but the data identify it (paper,
 | 5, 6, 13, 14 | BD1631J50100AHF | lag channels 7, 8, 15, 16 by 124°, as the vendor S-parameters predict (126°) |
 | 7, 8, 15, 16 | TCM2-33WX+ | |
 
-The antenna is a 5 × 5 array of dual-polarized Vivaldi elements. Only the horizontal polarization of the inner
+The antenna is a 6 × 6 array of dual-polarized Vivaldi elements. Only the horizontal polarization of the inner
 4 × 4 elements is connected (16 ADC channels on one board), so the dataset contains this 4 × 4 array in one
 polarization. The outer ring of elements is not connected. It gives the edge elements of the 4 × 4 array neighbors
 on all sides, for more symmetric element patterns, at the cost of stronger mutual coupling.
@@ -258,9 +258,9 @@ the phase-only calibration of the first manuscript, with |c<sub>k</sub>| = 1.)
 
 <p align="center"><em>Offline calibration and DOA evaluation pipeline, repeated for each of the five cross-validation
 folds (dashed frame). Numbers in parentheses are equation numbers of the paper, and the dashed bandpass filter is
-optional and not applied. (Fig. 2 of the paper.)</em></p>
+optional and not applied. (Fig. 3 of the paper.)</em></p>
 
-The coefficients follow from the pilot captures by the paper's equations (5)-(11); with the full dataset,
+The coefficients follow from the pilot captures by the paper's equations (6)-(12); with the full dataset,
 `calibration_from_pilots(kind, fold, data_dir)` (`code/python/load.py`) and `calibrate(kind, fold, data_dir)`
 (`code/matlab/calibrate.m`) recompute them, identical to this file to within 10<sup>−12</sup>.
 
@@ -268,9 +268,10 @@ The coefficients follow from the pilot captures by the paper's equations (5)-(11
 
 * The array lies in the y–z plane and looks along +x. Azimuth (Az) is measured from +x towards +y, elevation (El)
   from the x–y plane towards +z.
-* Steering vector of element *k* at (y<sub>k</sub>, z<sub>k</sub>):
-  a<sub>k</sub> = exp(j 2π/λ (y<sub>k</sub> u + z<sub>k</sub> v)), with u = cos El sin Az, v = sin El, λ = 0.2111 m
-  (the convention of the processing code with which the ground truth was validated).
+* Steering vector (eq. (1) of the paper): **a** = exp(j 2π/λ **E** **ξ**), taken element by element, where row *n*
+  of the 16 × 3 matrix **E** is the position (x, y, z) of the element of channel *n* (x = 0; y and z from
+  `setup.json`), **ξ** = [cos El cos Az, cos El sin Az, sin El]<sup>T</sup> is the unit vector toward the source,
+  and λ = 0.2111 m (the convention of the processing code with which the ground truth was validated).
 * Units: degrees, metres, seconds, hertz; transmit power in dBm is the signal generator setting, not radiated power.
 
 ## Quick start

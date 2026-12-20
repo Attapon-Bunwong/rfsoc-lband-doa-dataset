@@ -30,17 +30,17 @@ MIN_SEP_DEG, THRESH_DB = 2.0, -5.0  # peak rules of the paper
 
 
 def scan_grid():
-    """The paper's grid: theta_z in [-70, 70] deg (512 rows) x phi in [0, 180] deg (1024 columns), converted to
-    azimuth and elevation (az = atan2(sin tz cos phi, cos tz), el = asin(sin tz sin phi))."""
-    tz = np.radians(np.linspace(-70, 70, N_THETA))[:, None]
+    """The paper's grid: theta in [-70, 70] deg from the array normal (512 rows) x phi in [0, 180] deg (1024 columns), converted to
+    azimuth and elevation (az = atan2(sin th cos phi, cos th), el = asin(sin th sin phi))."""
+    th = np.radians(np.linspace(-70, 70, N_THETA))[:, None]
     ph = np.radians(np.linspace(0, 180, N_PHI))[None, :]
-    az = np.degrees(np.arctan2(np.sin(tz) * np.cos(ph), np.cos(tz)))
-    el = np.degrees(np.arcsin(np.sin(tz) * np.sin(ph)))
+    az = np.degrees(np.arctan2(np.sin(th) * np.cos(ph), np.cos(th)))
+    el = np.degrees(np.arcsin(np.sin(th) * np.sin(ph)))
     return az, el
 
 
 def spectra(R, A, n_src, normalize=True):
-    """BF, MVDR and MUSIC spectra (paper eqs. 2-4) in dB on the grid (peak 0 dB, or not normalised);
+    """BF, MVDR and MUSIC spectra (paper eqs. 3-5) in dB on the grid (peak 0 dB, or not normalised);
     A: steering vectors [..., 16]."""
     def quad(M):                                      # real(a^H M a) for every grid point
         return np.real(np.einsum("...k,...k->...", A.conj(), A @ M.T))

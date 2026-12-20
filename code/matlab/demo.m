@@ -48,15 +48,14 @@ nb = size(cap.x, 2) / 32768;
 fprintf('%s (%s): %d blocks, calibration %s\n', cap.id, m.scenario, nb, o.Calibration);
 for s = 1:ns, fprintf('  source %d: true Az %+6.1f  El %+5.1f\n', s, truth(s, 1), truth(s, 2)); end
 
-% scan grid of the paper: theta_z in [-70, 70] deg (512) x phi in [0, 180] deg (1024)
-[ph, tz] = meshgrid(deg2rad(linspace(0, 180, 1024)), deg2rad(linspace(-70, 70, 512)));
-AZ = rad2deg(atan2(sin(tz) .* cos(ph), cos(tz)));
-EL = rad2deg(asin(sin(tz) .* sin(ph)));
-pos = [[cap.setup.array.elements.y_m]' [cap.setup.array.elements.z_m]'];   % [16 x 2], channel order
-u = cosd(EL(:)') .* sind(AZ(:)');
-v = sind(EL(:)');
+% scan grid of the paper: theta in [-70, 70] deg (512) x phi in [0, 180] deg (1024), theta from the array normal
+[ph, th] = meshgrid(deg2rad(linspace(0, 180, 1024)), deg2rad(linspace(-70, 70, 512)));
+AZ = rad2deg(atan2(sin(th) .* cos(ph), cos(th)));
+EL = rad2deg(asin(sin(th) .* sin(ph)));
+E = [zeros(16, 1) [cap.setup.array.elements.y_m]' [cap.setup.array.elements.z_m]'];   % [16 x 3] positions (x, y, z), channel order
+xi = @(az, el) [cosd(el(:)') .* cosd(az(:)'); cosd(el(:)') .* sind(az(:)'); sind(el(:)')];   % [3 x M] unit vectors toward the sources
 lambda = 299792458 / cap.setup.carrier_hz;                     % c / carrier (setup.wavelength_m is rounded)
-A = exp(1i * 2 * pi / lambda * (pos(:, 1) * u + pos(:, 2) * v));   % [16 x Ngrid]
+A = exp(1i * 2 * pi / lambda * (E * xi(AZ, EL)));              % [16 x Ngrid] steering vectors, eq. (1) of the paper
 quad = @(M) reshape(real(sum(conj(A) .* (M * A), 1)), size(AZ));
 
 algs = {'BF', 'MVDR', 'MUSIC'};
@@ -109,7 +108,7 @@ if o.Plot   % spectra of the last fold, in the style of the paper's figures
     mns = char(8722);  lbl = @(v) strrep(arrayfun(@num2str, v, 'UniformOutput', false), '-', mns);
     if strcmp(o.View, 'azel')   % regular 0.5-deg Az x El grid over the paper's 70-deg scan cone
         [X, Y] = meshgrid(-70:0.5:70);
-        Ag = exp(1i * 2 * pi / lambda * (pos(:, 1) * (cosd(Y(:)') .* sind(X(:)')) + pos(:, 2) * sind(Y(:)')));
+        Ag = exp(1i * 2 * pi / lambda * (E * xi(X, Y)));
         qg = @(M) reshape(real(sum(conj(Ag) .* (M * Ag), 1)), size(X));
         S = {qg(R), 1 ./ qg(inv(R)), 1 ./ qg(Un * Un')};
         inside = (cosd(Y) .* sind(X)).^2 + sind(Y).^2 <= sind(70)^2;

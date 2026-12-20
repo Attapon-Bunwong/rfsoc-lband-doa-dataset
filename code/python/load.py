@@ -103,22 +103,27 @@ def covariance(capture, data_dir=None, n_blocks=PAPER_BLOCKS, coeff=None):
 
 
 def element_positions(data_dir=None):
-    """[16, 2] array of (y, z) element positions in metres, channel 1 first."""
+    """Matrix E of the paper, eq. (1): [16, 3] element positions (x, y, z) in metres, row n = channel n + 1.
+    The array lies in the y-z plane, so x = 0."""
     els = read_json("setup.json", data_dir)["array"]["elements"]
     els = sorted(els, key=lambda e: e["channel"])
-    return np.array([[e["y_m"], e["z_m"]] for e in els])
+    return np.array([[0.0, e["y_m"], e["z_m"]] for e in els])
+
+
+def unit_vector(az_deg, el_deg):
+    """Unit vector xi toward the source, [..., 3] = (cos El cos Az, cos El sin Az, sin El), as in eq. (1)."""
+    az, el = np.radians(az_deg), np.radians(el_deg)
+    return np.stack([np.cos(el) * np.cos(az), np.cos(el) * np.sin(az), np.sin(el)], axis=-1)
 
 
 def steering_vectors(az_deg, el_deg, data_dir=None):
-    """Ideal steering vectors of the paper, a_n = exp(j 2 pi / lambda (y_n cos(el) sin(az) + z_n sin(el))) with
-    lambda = c / carrier frequency, shape [..., 16]."""
+    """Ideal steering vectors of the paper, eq. (1): a = exp(j 2 pi / lambda E xi), element by element, with the
+    element positions E (element_positions), the unit vector xi toward the source (unit_vector) and
+    lambda = c / carrier frequency; shape [..., 16]."""
     setup = read_json("setup.json", data_dir)
-    az, el = np.radians(az_deg), np.radians(el_deg)
-    u = np.cos(el) * np.sin(az)
-    v = np.sin(el)
-    pos = element_positions(data_dir)
-    phase = 2 * np.pi / (C_LIGHT / setup["carrier_hz"]) * (np.multiply.outer(u, pos[:, 0]) + np.multiply.outer(v, pos[:, 1]))
-    return np.exp(1j * phase)
+    E = element_positions(data_dir)
+    xi = unit_vector(az_deg, el_deg)
+    return np.exp(1j * 2 * np.pi / (C_LIGHT / setup["carrier_hz"]) * (xi @ E.T))
 
 
 def calibration_coefficients(kind="multi_pilot", fold=1, data_dir=None):
@@ -137,9 +142,9 @@ def calibration_coefficients(kind="multi_pilot", fold=1, data_dir=None):
 
 
 def _unit_phasor_sums(capture, data_dir=None, n_blocks=PAPER_BLOCKS):
-    """Per-channel sums of the unit-modulus samples xhat_n(l) = exp(j arg x_n(l)) (paper eq. 5), after the common
-    20 MHz software local oscillator, the mean of rho_n(l) = xhat_n(l) conj(xhat_1(l)) (eq. 10), and the gain
-    g_n = |sum_l x_n(l) conj(x_1(l))| / sum_l |x_1(l)|^2 of every channel from the raw samples (eq. 7); block by
+    """Per-channel sums of the unit-modulus samples xhat_n(t) = exp(j arg x_n(t)) (paper eq. 6), after the common
+    20 MHz software local oscillator, the mean of rho_n(t) = xhat_n(t) conj(xhat_1(t)) (eq. 11), and the gain
+    g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 of every channel from the raw samples (eq. 8); block by
     block."""
     fs = read_json("setup.json", data_dir)["sample_rate_hz"]
     path = capture_path(capture, data_dir)
@@ -156,29 +161,29 @@ def _unit_phasor_sums(capture, data_dir=None, n_blocks=PAPER_BLOCKS):
             blk = ds[b].astype(float)
             xb = blk[..., 0] + 1j * blk[..., 1]                                    # [16, 32768]
             lo = np.exp(-2j * np.pi * PAPER_LO_HZ * (L + np.arange(xb.shape[1])) / fs)
-            xh = np.exp(1j * np.angle(xb * lo))                                     # (5)
+            xh = np.exp(1j * np.angle(xb * lo))                                     # (6)
             xsum += xh.sum(axis=1)
-            rsum += (xh * xh[0].conj()).sum(axis=1)                                 # (10)
+            rsum += (xh * xh[0].conj()).sum(axis=1)                                 # (11)
             csum += (xb * xb[0].conj()).sum(axis=1)
             p1 += float((np.abs(xb[0]) ** 2).sum())
             L += xb.shape[1]
-    return xsum, rsum / L, np.abs(csum) / p1                                       # (7)
+    return xsum, rsum / L, np.abs(csum) / p1                                       # (8)
 
 
 def calibration_from_pilots(kind="multi_pilot", fold=1, data_dir=None, n_blocks=PAPER_BLOCKS):
     """Recompute the paper's gain and phase calibration from the pilot captures (needs the full dataset); reproduces
     calibration.json. The pilots are the captures with paper role "pilot and test" / "pilot only" in captures.json.
-      multi_pilot (eqs. 5-8): over the training pilots p of the fold (all pilots not in its test list),
-          m_n = sum_l xhat_n(l) / sum_l xhat_1(l),  r_n = m_n a_1(Az_p, El_p) / a_n(Az_p, El_p),
-          g_n = |sum_l x_n(l) conj(x_1(l))| / sum_l |x_1(l)|^2 (raw samples),
+      multi_pilot (eqs. 6-9): over the training pilots p of the fold (all pilots not in its test list),
+          m_n = sum_t xhat_n(t) / sum_t xhat_1(t),  r_n = m_n a_1(Az_p, El_p) / a_n(Az_p, El_p),
+          g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 (raw samples),
           c_n = exp(-mean_p ln g_n) exp(-j arg sum_p r_n)
-      boresight (eqs. 10-11), from the boresight pilot: c_n = (1 / g_n) conj(mean_l rho_n(l)) / |mean_l rho_n(l)|
+      boresight (eqs. 11-12), from the boresight pilot: c_n = (1 / g_n) conj(mean_t rho_n(t)) / |mean_t rho_n(t)|
     Returns the 16 coefficients c (C = diag(c), applied as R_cal = C R C^H)."""
     caps = read_json("captures.json", data_dir)
     role = {cid: c.get("paper", {}).get("role") for cid, c in caps.items()}
     if kind == "boresight":
         _, rho, g = _unit_phasor_sums([cid for cid, r in role.items() if r == "pilot only"][0], data_dir, n_blocks)
-        return rho.conj() / np.abs(rho) / g                                       # (11)
+        return rho.conj() / np.abs(rho) / g                                       # (12)
     if kind != "multi_pilot":
         raise ValueError(f"unknown calibration {kind!r}")
     test = {f["fold"]: f["test"] for f in read_json("calibration.json", data_dir)["multi_pilot"]}[int(fold)]
@@ -191,7 +196,7 @@ def calibration_from_pilots(kind="multi_pilot", fold=1, data_dir=None, n_blocks=
         xsum, _, g = _unit_phasor_sums(cid, data_dir, n_blocks)
         src = caps[cid]["sources"][0]
         a = steering_vectors(src["az_deg"], src["el_deg"], data_dir)
-        acc += (xsum / xsum[0]) * a[0] / a                                         # (6)
+        acc += (xsum / xsum[0]) * a[0] / a                                         # (7)
         lg += np.log(g)
         n += 1
-    return np.exp(-lg / n) * np.exp(-1j * np.angle(acc))                          # (8)
+    return np.exp(-lg / n) * np.exp(-1j * np.angle(acc))                          # (9)
