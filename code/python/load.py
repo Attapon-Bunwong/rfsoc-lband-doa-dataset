@@ -142,16 +142,15 @@ def calibration_coefficients(kind="multi_pilot", fold=1, data_dir=None):
 
 
 def _unit_phasor_sums(capture, data_dir=None, n_blocks=PAPER_BLOCKS):
-    """Per-channel sums of the unit-modulus samples xhat_n(t) = exp(j arg x_n(t)) (paper eq. 6), after the common
-    20 MHz software local oscillator, the mean of rho_n(t) = xhat_n(t) conj(xhat_1(t)) (eq. 8), and the gain
-    g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 of every channel from the raw samples (eq. 7); block by
+    """Per-channel sum s_n = sum_t xhat_n(t) conj(xhat_1(t)) (paper eqs. 11, 12) of the unit-modulus samples
+    xhat_n(t) = x_n(t) / |x_n(t)| (eq. 10), after the common 20 MHz software local oscillator, and the gain
+    g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 of every channel from the raw samples (eq. 8); block by
     block."""
     fs = read_json("setup.json", data_dir)["sample_rate_hz"]
     path = capture_path(capture, data_dir)
     if not path.exists():
         raise FileNotFoundError(f"{path}: the calibration needs all 33 pilot captures of the full dataset (Zenodo)")
-    xsum = np.zeros(16, complex)
-    rsum = np.zeros(16, complex)
+    sn = np.zeros(16, complex)
     csum = np.zeros(16, complex)
     p1 = 0.0
     L = 0
@@ -161,29 +160,27 @@ def _unit_phasor_sums(capture, data_dir=None, n_blocks=PAPER_BLOCKS):
             blk = ds[b].astype(float)
             xb = blk[..., 0] + 1j * blk[..., 1]                                    # [16, 32768]
             lo = np.exp(-2j * np.pi * PAPER_LO_HZ * (L + np.arange(xb.shape[1])) / fs)
-            xh = np.exp(1j * np.angle(xb * lo))                                     # (6)
-            xsum += xh.sum(axis=1)
-            rsum += (xh * xh[0].conj()).sum(axis=1)                                 # (8)
+            xh = np.exp(1j * np.angle(xb * lo))                                     # (10)
+            sn += (xh * xh[0].conj()).sum(axis=1)                                   # (11), (12)
             csum += (xb * xb[0].conj()).sum(axis=1)
             p1 += float((np.abs(xb[0]) ** 2).sum())
             L += xb.shape[1]
-    return xsum, rsum / L, np.abs(csum) / p1                                       # (7)
+    return sn, np.abs(csum) / p1                                                   # (8)
 
 
 def calibration_from_pilots(kind="multi_pilot", fold=1, data_dir=None, n_blocks=PAPER_BLOCKS):
     """Recompute the paper's gain and phase calibration from the pilot captures (needs the full dataset); reproduces
     calibration.json. The pilots are the captures with paper role "pilot and test" / "pilot only" in captures.json.
-      multi_pilot (eqs. 6, 7, 11, 12): over the training pilots p of the fold (all pilots not in its test list),
-          m_n = sum_t xhat_n(t) / sum_t xhat_1(t),  r_n = m_n a_1(Az_p, El_p) / a_n(Az_p, El_p),
-          g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 (raw samples),
-          c_n = exp(-mean_p ln g_n) exp(-j arg sum_p r_n)
-      boresight (eqs. 8-9), from the boresight pilot: c_n = (1 / g_n) conj(mean_t rho_n(t)) / |mean_t rho_n(t)|
+    With s_n = sum_t xhat_n(t) conj(xhat_1(t)) and g_n = |sum_t x_n(t) conj(x_1(t))| / sum_t |x_1(t)|^2 (raw samples),
+      multi_pilot (eqs. 6, 9, 12, 13): over the training pilots p of the fold (all pilots not in its test list),
+          r_n = (conj(a_n(Az_p, El_p)) a_1(Az_p, El_p)) s_n,  c_n = exp(-mean_p ln g_n) exp(-j angle(sum_p r_n))
+      boresight (eqs. 6, 8, 11), from the boresight pilot: c_n = (1 / g_n) exp(-j angle(s_n))
     Returns the 16 coefficients c (C = diag(c), applied as R_cal = C R C^H)."""
     caps = read_json("captures.json", data_dir)
     role = {cid: c.get("paper", {}).get("role") for cid, c in caps.items()}
     if kind == "boresight":
-        _, rho, g = _unit_phasor_sums([cid for cid, r in role.items() if r == "pilot only"][0], data_dir, n_blocks)
-        return rho.conj() / np.abs(rho) / g                                       # (9)
+        sn, g = _unit_phasor_sums([cid for cid, r in role.items() if r == "pilot only"][0], data_dir, n_blocks)
+        return sn.conj() / np.abs(sn) / g                                         # (6), (8), (11)
     if kind != "multi_pilot":
         raise ValueError(f"unknown calibration {kind!r}")
     test = {f["fold"]: f["test"] for f in read_json("calibration.json", data_dir)["multi_pilot"]}[int(fold)]
@@ -193,10 +190,10 @@ def calibration_from_pilots(kind="multi_pilot", fold=1, data_dir=None, n_blocks=
     for cid, r in role.items():
         if r not in ("pilot and test", "pilot only") or cid in test:
             continue
-        xsum, _, g = _unit_phasor_sums(cid, data_dir, n_blocks)
+        sn, g = _unit_phasor_sums(cid, data_dir, n_blocks)
         src = caps[cid]["sources"][0]
         a = steering_vectors(src["az_deg"], src["el_deg"], data_dir)
-        acc += (xsum / xsum[0]) * a[0] / a                                         # (11)
+        acc += (a.conj() * a[0]) * sn                                              # (12)
         lg += np.log(g)
         n += 1
-    return np.exp(-lg / n) * np.exp(-1j * np.angle(acc))                          # (12)
+    return np.exp(-lg / n) * np.exp(-1j * np.angle(acc))                          # (6), (9), (13)

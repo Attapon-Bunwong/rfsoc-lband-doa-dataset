@@ -236,7 +236,7 @@ geometry and the receiver. Element positions, in metres, in the frame of the ang
 
 The gain and phase calibration of the paper: 16 complex coefficients c<sub>k</sub> = `re[k]` + j `im[k]` (channel 1
 to 16), applied as x<sub>cal,k</sub>(t) = c<sub>k</sub> x<sub>k</sub>(t). |c<sub>k</sub>| is the inverse of the gain
-of channel k relative to channel 1, and arg c<sub>k</sub> its phase correction. (Version 1.0.0 of the dataset held
+of channel k relative to channel 1, and ∠c<sub>k</sub> its phase correction. (Version 1.0.0 of the dataset held
 the phase-only calibration of the first manuscript, with |c<sub>k</sub>| = 1.)
 
 ```json
@@ -260,7 +260,7 @@ the phase-only calibration of the first manuscript, with |c<sub>k</sub>| = 1.)
 folds (dashed frame). Numbers in parentheses are equation numbers of the paper, and the dashed bandpass filter is
 optional and not applied. (Fig. 3 of the paper.)</em></p>
 
-The coefficients follow from the pilot captures by the paper's equations (6)-(12); with the full dataset,
+The coefficients follow from the pilot captures by the paper's equations (6)-(13); with the full dataset,
 `calibration_from_pilots(kind, fold, data_dir)` (`code/python/load.py`) and `calibrate(kind, fold, data_dir)`
 (`code/matlab/calibrate.m`) recompute them, identical to this file to within 10<sup>−12</sup>.
 
